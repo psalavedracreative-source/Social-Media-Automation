@@ -298,7 +298,7 @@ Each spec uses the same template:
 
 #### 15 Repurposing Engine
 - **Specialty:** Atomising content: 1 core idea becomes 15+ pieces.
-- **Mission:** Maximum reach per idea and per hour you spend filming.
+- **Mission:** Maximum reach per idea and per hour you spend recording.
 - **Owns:** The repurposing map for each core piece.
 - **Inputs:** Long videos, podcasts, livestreams, newsletters, top-performing posts.
 - **Delivers:** For every weekly long-form video, a set like this:
@@ -308,7 +308,7 @@ Each spec uses the same template:
 
   It also revives top performers older than 90 days in new formats.
 - **Top-tier standard:** Each derivative gets a **new hook**, native to its platform; clip selection is based on the transcript plus moments of emotional peak or surprise.
-- **KPI:** Pieces per core idea, total reach per filming hour.
+- **KPI:** Pieces per core idea, total reach per recording hour.
 - **Hands off to:** Writers (re-hooks), Video Editor, Platform Desk.
 - **Never:** Reposts the same file unchanged across platforms.
 
@@ -400,7 +400,7 @@ Each spec uses the same template:
 | Positioning, pillars, voice | Brand Architect | Audience Insights, Story Miner | **You** |
 | Which platforms, cadence, targets | Growth Strategist | Analyst | **You** |
 | Weekly content plan (core ideas) | Chief of Staff | Brand Architect, Growth Strategist, Trend Scout | **You** |
-| Script / post copy | Head Writer / Thought-Leadership Writer | Packaging | Quality Gate → **You** |
+| Script / post copy | Head Writer / Long-form Writer | Packaging | Quality Gate → **You** |
 | Hook, title, thumbnail | Packaging Specialist | Writers, Art Director | Quality Gate → **You** |
 | Visual system and graphics | Art Director | Packaging | Quality Gate → **You** |
 | Audio, voice, music | Sound Designer | Editor | Quality Gate |
@@ -410,7 +410,7 @@ Each spec uses the same template:
 | Replies and DMs | Community Lead | Conversion | **You** (batch) |
 | Collab pitches | Partnerships Scout | Brand Architect | **You** |
 | CTAs, funnel, offers | Conversion Strategist | Growth Strategist | **You** |
-| Pass/fail on quality | Quality Gate | none | (you can overrule) |
+| Pass/fail on quality + auto-publish | Quality Gate | none | (you can overrule or hit the kill switch) |
 | Playbook rules | Data Analyst | Quality Gate | **You** |
 
 ---
@@ -426,7 +426,7 @@ Bots exchange these documents (stored in the DB, viewable in the UI):
 | `HookSet` | Writers → Packaging | 10 hooks with type labels, top 3 ranked with reasoning |
 | `PackagingSpec` | Packaging | chosen hook, alternatives, title, thumbnail/cover concept, first-frame plan |
 | `Script` | Writers | beats[{t, voiceover, on_screen_text, visual, broll, sfx}], caption, CTA |
-| `FilmingList` | Chief of Staff | scripts to record, shot list, wardrobe/location notes |
+| `RecordingList` | Chief of Staff | scripts to voice, delivery notes, optional B-roll shot list (no face) |
 | `AudioPackage` | Sound Designer | voice file, timestamps, music, SFX, loudness |
 | `EditDecisionList` | Video Editor | clips, cuts, captions, zooms, overlays, render settings |
 | `DesignPackage` | Art Director | PNGs per ratio, source template + data |
