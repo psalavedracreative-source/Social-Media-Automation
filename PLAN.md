@@ -2,6 +2,8 @@
 
 A local, browser-based "agency in a box": a team of specialised AI agents (strategist, competitor analyst, scriptwriter, designer, voiceover artist, video editor, community manager, analyst) that together run a brand's entire social presence, with you as Creative Director approving what ships.
 
+> **Note:** your locked decisions in [`DECISIONS.md`](./DECISIONS.md) (faceless, TikTok/YouTube/Facebook, $0 budget, auto-publish) override the tool, cost and platform choices below.
+
 Detailed bot role specifications: see [`ROLES.md`](./ROLES.md).
 
 This document covers:
