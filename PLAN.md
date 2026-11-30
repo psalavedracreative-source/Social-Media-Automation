@@ -2,6 +2,8 @@
 
 A local, browser-based "agency in a box": a team of specialised AI agents (strategist, competitor analyst, scriptwriter, designer, voiceover artist, video editor, community manager, analyst) that together run a brand's entire social presence, with you as Creative Director approving what ships.
 
+Detailed bot role specifications: see [`ROLES.md`](./ROLES.md).
+
 This document covers:
 
 1. [The core principle (why most AI content looks generic, and how this avoids it)](#1-the-core-principle)
